@@ -1,0 +1,42 @@
+﻿@model Departamento
+
+<h1>Editar Departamento</h1>
+
+<div>
+    <div>
+        <div>
+            <div>
+                <div>
+                    <form method="post">
+                        <div>
+                            <label>Número Departamento</label>
+                            <input type="text" name="Dept_no" value="@Model.Dept_no" readonly />
+                        </div>
+
+                        <div>
+                            <label>Nombre</label>
+                            <input type="text" name="Dnombre" value="@Model.Dnombre" />
+                        </div>
+
+                        <div>
+                            <label>Localidad</label>
+                            <input type="text" name="Loc" value="@Model.Loc" />
+                        </div>
+
+                        <div>
+                            <a asp-controller="Departamentos"
+                               asp-action="Index"
+                               class="btn btn-secondary">
+                                Cancelar
+                            </a>
+
+                            <button type="submit" class="btn btn-primary">
+                                Editar departamento
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

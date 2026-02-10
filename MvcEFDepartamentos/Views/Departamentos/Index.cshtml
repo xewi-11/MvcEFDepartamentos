@@ -1,0 +1,35 @@
+﻿@model List<Departamento>
+@{
+    ViewData["Title"] = "Departamentos";
+}
+
+<h1>Departamentos</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Crear Nuevo Departamento</a>
+
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nombre</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var departamento in Model)
+        {
+            <tr>
+                <td>@departamento.Dept_no</td>
+                <td>@departamento.Dnombre</td>
+                <td>
+                    <a asp-action="Update" asp-route-dept_no="@departamento.Dept_no" class="btn btn-secondary">Editar</a>
+                    <a asp-action="Delete" asp-route-dept_no="@departamento.Dept_no" class="btn btn-danger">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+
+</table>
